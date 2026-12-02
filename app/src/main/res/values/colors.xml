@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Infinix Signature Cyber Neon Teal & Deep Black -->
+    <color name="infinix_teal">#00F298</color>
+    <color name="infinix_teal_dark">#00D084</color>
+    <color name="infinix_bg_pitch_black">#000000</color>
+    <color name="infinix_surface_charcoal">#121212</color>
+
+    <!-- Commons color overrides -->
+    <color name="default_primary_color">#00F298</color>
+    <color name="theme_dark_background_color">#000000</color>
+    <color name="theme_black_background_color">#000000</color>
+    <color name="default_widget_bg_color">#000000</color>
+</resources>
